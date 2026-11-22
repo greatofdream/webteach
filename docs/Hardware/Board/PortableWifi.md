@@ -236,6 +236,34 @@ Press the [1], [2], [3] or [4] key and hit [enter] to select the debug level
 ```
 + [刷完debian使用RNDIS连接](https://www.wlplove.com/archives/97/)
 
+#### 实测分区表（GPT，eMMC 4GB）
+
+| 分区 | 节点 | 偏移 | 大小 |
+| --- | --- | --- | --- |
+| modem（挂载为 `/firmware`） | mmcblk0p1 | 0x04000000 | 64MB |
+| sbl1 / sbl1bak | p2 / p3 | 0x08000000 | 512KB |
+| aboot / abootbak | p4 / p5 | 0x08100000 | 1MB |
+| rpm / rpmbak | p6 / p7 | 0x08300000 | 512KB |
+| tz / tzbak | p8 / p9 | 0x08400000 | 512KB |
+| hyp / hypbak | p10 / p11 | 0x08500000 | 512KB |
+| pad | p12 | 0x08600000 | 1MB |
+| **modemst1** | p13 | 0x08700000 | 1.5MB |
+| **modemst2** | p14 | 0x08880000 | 1.5MB |
+| misc | p15 | 0x08a00000 | 1MB |
+| fsc / ssd | p16 / p17 | 0x08b00000 | 1KB / 8KB |
+| splash | p18 | 0x08b02400 | 10MB |
+| DDR | p19 | 0x0c000000 | 32KB |
+| fsg | p20 | 0x0c008000 | 1.5MB |
+| sec | p21 | 0x0c188000 | 16KB |
+| **boot** | p22 | 0x0c18c000 | 16MB |
+| **system** | p23 | 0x0d18c000 | 800MB |
+| **persist** | p24 | 0x3f18c000 | 32MB |
+| cache | p25 | 0x4118c000 | 128MB |
+| recovery | p26 | 0x4918c000 | 16MB |
+| **userdata** | p27 | 0x4a18c000 | ~2.48GB |
+
+> ⚠️ **`build_bootimg_msm8916.sh` 里的 `root=/dev/mmcblk0p14` 是错的**——p14 是 `modemst2`（1.5MB）。那个值来自另一台设备（UZ801）的 GPT。Linux rootfs 应改用 `system`(p23, 800MB) 或 `userdata`(p27)。
+
 ## ASR
 [官网](https://www.asrmicro.com/proinfo/1.html)
 ## 紫光展锐
