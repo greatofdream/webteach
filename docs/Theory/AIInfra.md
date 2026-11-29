@@ -1,4 +1,5 @@
 # AI Infra
++ [AI Infra Seminars 课程表](https://infra.seminars.lcpu.dev/schedule)：AI Infra 系列讲座索引，可按主题查看各期内容
 + [程序性能优化理论与方法 高伟]() [github](https://github.com/AdvancedCompiler/AdvancedCompiler)
   + 程序性能的度量指标：程序执行时间、计算与访存效率、吞吐量与延迟、加速比、Amdahl定律、Gustafson定律[不限制数据集的大小](https://zhuanlan.zhihu.com/p/107699284)
   + 性能测量：`gprof`在使用GCC或LLVM编译链接程序时，添加选项-pg，表示产生的程序可以使用gprof分析;Perf工具是基于用户空间数据上的命令行性能分析工具，支持软硬件计数器，并可以像strace工具一样跟踪内核调用，`perf top`;硬盘监控`iotop`

@@ -187,6 +187,7 @@ export default defineUserConfig({
 		  '',
 	    'Torch',
 	    'LLM/',
+	    'LLM/CS336',
 	  ],
 	  '/Coding/': [
 		  '',
@@ -287,7 +288,8 @@ export default defineUserConfig({
 	  ],
 	  '/Theory/': [
 		  '',
-		  'Algorithm'
+		  'Algorithm',
+		  'AIInfra',
 	  ],
 	  '/Tools/': [
 		 '',

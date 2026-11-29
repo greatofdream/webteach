@@ -1,4 +1,5 @@
 # 大语言模型（LLM）
++ [Stanford CS336: Language Modeling from Scratch](./CS336.md)：从零实现语言模型，覆盖 tokenizer、Transformer、训练、并行与 scaling
 + [交大的课程资料](https://github.com/Lordog/dive-into-llms) [昇腾的类似的课程与资料](https://www.hiascend.com/edu/growth/lm-development#classification-floor-1)
 + [动手学大模型应用开发](https://datawhalechina.github.io/llm-universe)：提供了LLM的API调用示例
 + [面向开发者的 LLM 入门教程 吴恩达大模型系列课程中文版](https://github.com/datawhalechina/llm-cookbook)
