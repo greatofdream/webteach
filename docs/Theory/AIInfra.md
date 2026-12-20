@@ -1,5 +1,7 @@
 # AI Infra
 + [AI Infra Seminars 课程表](https://infra.seminars.lcpu.dev/schedule)：AI Infra 系列讲座索引，可按主题查看各期内容
++ [深入理解 AI Infra：量化分析与系统设计（李博杰）](https://github.com/bojieli/ai-infra-book)：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计，含全书 PDF、在线阅读和配套计算工具
++ [LLM 推理与 Serving 学习路线](./AIInfra-LLMServing.md)：按“算账 → 技术主线 → 工程实现 → 论文 → 源码”的顺序整理 Session 07 相关材料
 + [程序性能优化理论与方法 高伟]() [github](https://github.com/AdvancedCompiler/AdvancedCompiler)
   + 程序性能的度量指标：程序执行时间、计算与访存效率、吞吐量与延迟、加速比、Amdahl定律、Gustafson定律[不限制数据集的大小](https://zhuanlan.zhihu.com/p/107699284)
   + 性能测量：`gprof`在使用GCC或LLVM编译链接程序时，添加选项-pg，表示产生的程序可以使用gprof分析;Perf工具是基于用户空间数据上的命令行性能分析工具，支持软硬件计数器，并可以像strace工具一样跟踪内核调用，`perf top`;硬盘监控`iotop`

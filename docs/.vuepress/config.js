@@ -290,6 +290,7 @@ export default defineUserConfig({
 		  '',
 		  'Algorithm',
 		  'AIInfra',
+		  'AIInfra-LLMServing',
 	  ],
 	  '/Tools/': [
 		 '',
